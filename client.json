@@ -1,0 +1,16 @@
+{
+  "client_id": "https://technigmaai.github.io/dsh-listonic-oauth/client.json",
+  "client_name": "DeepSeek Harness",
+  "client_uri": "https://github.com/technigmaai/dsh-listonic-oauth",
+  "redirect_uris": [
+    "http://127.0.0.1:49305/mcp/oauth/callback/6199a88bccf9dd6968f1bea7fc18c2529cadb3b019d6481542c169ad92b04077"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none"
+}
